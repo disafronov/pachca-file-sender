@@ -1,5 +1,3 @@
-# syntax=docker.io/docker/dockerfile:1.7-labs
-
 FROM python:3.15.3-slim AS base
 
 ENV PYTHONDONTWRITEBYTECODE=1
